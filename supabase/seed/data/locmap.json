@@ -1,0 +1,1422 @@
+{
+ "Abubakar Tafawa Balewa University, Bauchi": {
+  "state": "Bauchi",
+  "city": "Bauchi"
+ },
+ "Ahmadu Bello University, Zaria": {
+  "state": "Kaduna",
+  "city": "Zaria"
+ },
+ "Bayero University, Kano": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Federal University Gashua, Yobe": {
+  "state": "Yobe",
+  "city": "Gashua"
+ },
+ "Federal University of Petroleum Resources, Effurun": {
+  "state": "Delta",
+  "city": "Effurun"
+ },
+ "Federal University of Technology, Akure": {
+  "state": "Ondo",
+  "city": "Akure"
+ },
+ "Federal University of Technology, Minna": {
+  "state": "Niger",
+  "city": "Minna"
+ },
+ "Federal University of Technology, Owerri": {
+  "state": "Imo",
+  "city": "Owerri"
+ },
+ "Federal University, Dutse, Jigawa State": {
+  "state": "Jigawa",
+  "city": "Dutse"
+ },
+ "Federal University, Dutsin-Ma, Katsina": {
+  "state": "Katsina",
+  "city": "Dutsin-Ma"
+ },
+ "Federal University, Kashere, Gombe State": {
+  "state": "Gombe",
+  "city": "Kashere"
+ },
+ "Federal University, Lafia, Nasarawa State": {
+  "state": "Nasarawa",
+  "city": "Lafia"
+ },
+ "Federal University, Lokoja, Kogi State": {
+  "state": "Kogi",
+  "city": "Lokoja"
+ },
+ "Alex Ekwueme University, Ndufu-Alike, Ebonyi State": {
+  "state": "Ebonyi",
+  "city": "Ndufu-Alike"
+ },
+ "Federal University, Otuoke, Bayelsa": {
+  "state": "Bayelsa",
+  "city": "Otuoke"
+ },
+ "Federal University, Oye-Ekiti, Ekiti State": {
+  "state": "Ekiti",
+  "city": "Oye-Ekiti"
+ },
+ "Federal University, Wukari, Taraba State": {
+  "state": "Taraba",
+  "city": "Wukari"
+ },
+ "Federal University, Birnin Kebbi": {
+  "state": "Kebbi",
+  "city": "Birnin Kebbi"
+ },
+ "Federal University, Gusau Zamfara": {
+  "state": "Zamfara",
+  "city": "Gusau"
+ },
+ "Michael Okpara University of Agricultural Umudike": {
+  "state": "Abia",
+  "city": "Umudike"
+ },
+ "Modibbo Adama University of Technology, Yola": {
+  "state": "Adamawa",
+  "city": "Yola"
+ },
+ "National Open University of Nigeria, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Nigeria Police Academy Wudil": {
+  "state": "Kano",
+  "city": "Wudil"
+ },
+ "Nigerian Defence Academy Kaduna": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Nnamdi Azikiwe University, Awka": {
+  "state": "Anambra",
+  "city": "Awka"
+ },
+ "Obafemi Awolowo University,Ile-Ife": {
+  "state": "Osun",
+  "city": "Ile-Ife"
+ },
+ "University of Abuja, Gwagwalada": {
+  "state": "FCT",
+  "city": "Gwagwalada"
+ },
+ "Federal University of Agriculture, Abeokuta": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Joseph Sarwuan Tarka University, Makurdi": {
+  "state": "Benue",
+  "city": "Makurdi"
+ },
+ "University of Benin": {
+  "state": "Edo",
+  "city": "Benin City"
+ },
+ "University of Calabar": {
+  "state": "Cross River",
+  "city": "Calabar"
+ },
+ "University of Ibadan": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "University of Ilorin": {
+  "state": "Kwara",
+  "city": "Ilorin"
+ },
+ "University of Jos": {
+  "state": "Plateau",
+  "city": "Jos"
+ },
+ "University of Lagos": {
+  "state": "Lagos",
+  "city": "Lagos"
+ },
+ "University of Maiduguri": {
+  "state": "Borno",
+  "city": "Maiduguri"
+ },
+ "University of Nigeria, Nsukka": {
+  "state": "Enugu",
+  "city": "Nsukka"
+ },
+ "University of Port-Harcourt": {
+  "state": "Rivers",
+  "city": "Port Harcourt"
+ },
+ "University of Uyo": {
+  "state": "Akwa Ibom",
+  "city": "Uyo"
+ },
+ "Usumanu Danfodiyo University": {
+  "state": "Sokoto",
+  "city": "Sokoto"
+ },
+ "Nigerian Maritime University Okerenkoko, Delta State": {
+  "state": "Delta",
+  "city": "Okerenkoko"
+ },
+ "Air Force Institute of Technology, Kaduna": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Nigerian Army University Biu": {
+  "state": "Borno",
+  "city": "Biu"
+ },
+ "Federal University of Health Sciences, Otukpo, Benue State": {
+  "state": "Benue",
+  "city": "Otukpo"
+ },
+ "Federal University of Agriculture, Zuru, Kebbi State": {
+  "state": "Kebbi",
+  "city": "Zuru"
+ },
+ "Federal University of Technology, Babura, Jigawa State": {
+  "state": "Jigawa",
+  "city": "Babura"
+ },
+ "Federal University of Technology, Ikot Abasi, Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Ikot Abasi"
+ },
+ "Federal University of Health Sciences, Azare, Bauchi State": {
+  "state": "Bauchi",
+  "city": "Azare"
+ },
+ "Federal University of Health Sciences, Ila Orangun, Osun State": {
+  "state": "Osun",
+  "city": "Ila Orangun"
+ },
+ "David Nweze Umahi Federal University of Medical Sciences, Uburu": {
+  "state": "Ebonyi",
+  "city": "Uburu"
+ },
+ "Admiralty University Ibusa, Delta State": {
+  "state": "Delta",
+  "city": "Ibusa"
+ },
+ "Federal University of Transportation Daura, Katsina": {
+  "state": "Katsina",
+  "city": "Daura"
+ },
+ "African Aviation and Aerospace University": {
+  "state": null,
+  "city": null
+ },
+ "National University of Science and Technology, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Federal University of Agriculture Bassam-Biri, Bayelsa": {
+  "state": "Bayelsa",
+  "city": "Bassambiri"
+ },
+ "Federal University of Health Sciences Kwale, Delta State": {
+  "state": "Delta",
+  "city": "Kwale"
+ },
+ "Federal University of Health Sciences, Katsina": {
+  "state": "Katsina",
+  "city": null
+ },
+ "Federal University of Agriculture, Mubi": {
+  "state": "Adamawa",
+  "city": "Mubi"
+ },
+ "Federal University of Education, Zaria, Kaduna State": {
+  "state": "Kaduna",
+  "city": "Zaria"
+ },
+ "Alvan Ikoku Federal University of Education, Owerri, Imo State": {
+  "state": "Imo",
+  "city": "Owerri"
+ },
+ "Yusuf Maitama Sule Federal University of Education, Kano": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Adeyemi Federal University of Education, Ondo": {
+  "state": "Ondo",
+  "city": "Ondo"
+ },
+ "Federal University of Allied Health Sciences, Enugu": {
+  "state": "Enugu",
+  "city": "Enugu"
+ },
+ "Federal University of Medicine and Medical Sciences, Abeokuta": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Federal University of Education Pankshin, Plateau State": {
+  "state": "Plateau",
+  "city": "Pankshin"
+ },
+ "Federal University of Education Kontagora, Niger State": {
+  "state": "Niger",
+  "city": "Kontagora"
+ },
+ "University of Maritime Studies, Oron, Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Oron"
+ },
+ "Federal University of Environment and Technology, Tai Town, Ogoniland, Rivers State": {
+  "state": "Rivers",
+  "city": null
+ },
+ "Federal University of Applied Sciences, Kachia, Kaduna State": {
+  "state": "Kaduna",
+  "city": "Kachia"
+ },
+ "Tai Solarin Federal University of Education, Ijagun, Ijebu Ode": {
+  "state": "Ogun",
+  "city": "Ijebu Ode"
+ },
+ "Federal University of Agriculture and Developmental Studies, Iragbuji, Osun State": {
+  "state": "Osun",
+  "city": "Iragbiji"
+ },
+ "Federal University of Technology and Environmental Studies, Iyin-Ekiti, Ekiti State.": {
+  "state": "Ekiti",
+  "city": "Iyin-Ekiti"
+ },
+ "Federal University of Agriculture and Technology Okeho, Oyo State": {
+  "state": "Oyo",
+  "city": "Okeho"
+ },
+ "Federal University of Health Science and Technology, Tsafe": {
+  "state": "Zamfara",
+  "city": "Tsafe"
+ },
+ "Federal University of Agriculture and Technology Obio-Akpa Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Obio Akpa"
+ },
+ "Federal University of Science and Technology, Epe": {
+  "state": "Lagos",
+  "city": "Epe"
+ },
+ "Federal University of Science and Technology, Kabo, Kano": {
+  "state": "Kano",
+  "city": "Kabo"
+ },
+ "Federal University of Technology Ilaro": {
+  "state": "Ogun",
+  "city": "Ilaro"
+ },
+ "Armed Forces College of Medicine, Yaba, Lagos": {
+  "state": "Lagos",
+  "city": "Yaba"
+ },
+ "Rivers State University": {
+  "state": "Rivers",
+  "city": "Port Harcourt"
+ },
+ "Ambrose Alli University, Ekpoma": {
+  "state": "Edo",
+  "city": "Ekpoma"
+ },
+ "Abia State University, Uturu": {
+  "state": "Abia",
+  "city": "Uturu"
+ },
+ "Ekiti State University": {
+  "state": "Ekiti",
+  "city": "Ado-Ekiti"
+ },
+ "Enugu State University of Science and Technology, Enugu": {
+  "state": "Enugu",
+  "city": "Agbani"
+ },
+ "Olabisi Onabanjo University, Ago Iwoye": {
+  "state": "Ogun",
+  "city": "Ago Iwoye"
+ },
+ "Lagos State University, Ojo": {
+  "state": "Lagos",
+  "city": "Ojo"
+ },
+ "Ladoke Akintola University of Technology, Ogbomoso": {
+  "state": "Oyo",
+  "city": "Ogbomoso"
+ },
+ "Rev. Fr. Moses Orshio Adasu (Formerly, Benue State University), Makurdi": {
+  "state": "Benue",
+  "city": "Makurdi"
+ },
+ "Delta State University Abraka": {
+  "state": "Delta",
+  "city": "Abraka"
+ },
+ "Imo State University, Owerri": {
+  "state": "Imo",
+  "city": "Owerri"
+ },
+ "Adekunle Ajasin University, Akungba": {
+  "state": "Ondo",
+  "city": "Akungba-Akoko"
+ },
+ "Prince Abubakar Audu University Anyigba": {
+  "state": "Kogi",
+  "city": "Anyigba"
+ },
+ "Chukwuemeka Odumegwu Ojukwu University, Uli": {
+  "state": "Anambra",
+  "city": "Uli"
+ },
+ "Ebonyi State University, Abakaliki": {
+  "state": "Ebonyi",
+  "city": "Abakaliki"
+ },
+ "Aliko Dangote university of Science & Technology, Wudil": {
+  "state": "Kano",
+  "city": "Wudil"
+ },
+ "Niger Delta University Yenagoa": {
+  "state": "Bayelsa",
+  "city": "Amassoma"
+ },
+ "Adamawa State University Mubi": {
+  "state": "Adamawa",
+  "city": "Mubi"
+ },
+ "Nasarawa State University Keffi": {
+  "state": "Nasarawa",
+  "city": "Keffi"
+ },
+ "University of Cross River State, Calabar": {
+  "state": "Cross River",
+  "city": "Calabar"
+ },
+ "Gombe State Univeristy, Gombe": {
+  "state": "Gombe",
+  "city": "Gombe"
+ },
+ "Kaduna State University, Kaduna": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Ibrahim Badamasi Babangida University, Lapai": {
+  "state": "Niger",
+  "city": "Lapai"
+ },
+ "Plateau State University Bokkos": {
+  "state": "Plateau",
+  "city": "Bokkos"
+ },
+ "Yobe State University, Damaturu": {
+  "state": "Yobe",
+  "city": "Damaturu"
+ },
+ "Kebbi State University of Science and Technology, Aliero": {
+  "state": "Kebbi",
+  "city": "Aliero"
+ },
+ "Umar Musa Yar' Adua University Katsina": {
+  "state": "Katsina",
+  "city": "Katsina"
+ },
+ "Osun State University Osogbo": {
+  "state": "Osun",
+  "city": "Osogbo"
+ },
+ "Olusegun Agagu University of Sc. & Tech., Okitipupa, Ondo": {
+  "state": "Ondo",
+  "city": "Okitipupa"
+ },
+ "Taraba State University, Jalingo": {
+  "state": "Taraba",
+  "city": "Jalingo"
+ },
+ "Kwara State University, Ilorin": {
+  "state": "Kwara",
+  "city": "Malete"
+ },
+ "Sokoto State University": {
+  "state": "Sokoto",
+  "city": "Sokoto"
+ },
+ "Akwa Ibom State University, Ikot Akpaden": {
+  "state": "Akwa Ibom",
+  "city": "Ikot Akpaden"
+ },
+ "Ignatius Ajuru University of Education,Rumuolumeni": {
+  "state": "Rivers",
+  "city": "Port Harcourt"
+ },
+ "Bauchi State University, Gadau": {
+  "state": "Bauchi",
+  "city": "Gadau"
+ },
+ "Northwest University Kano": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "First Technical University Ibadan": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Sule Lamido University, Kafin Hausa, Jigawa": {
+  "state": "Jigawa",
+  "city": "Kafin Hausa"
+ },
+ "University of Medical Sciences, Ondo City, Ondo State": {
+  "state": "Ondo",
+  "city": "Ondo"
+ },
+ "Edo State University, Iyamho": {
+  "state": "Edo",
+  "city": "Iyamho"
+ },
+ "Kingsley Ozumba Mbadiwe University Ogboko, Imo State": {
+  "state": "Imo",
+  "city": "Ogboko"
+ },
+ "University of Africa Toru Orua, Bayelsa State": {
+  "state": "Bayelsa",
+  "city": "Toru-Orua"
+ },
+ "Kashim Ibrahim ( formerly Bornu State) University, Maiduguri": {
+  "state": "Borno",
+  "city": "Maiduguri"
+ },
+ "Moshood Abiola University of Science and Technology Abeokuta": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Zamfara State University": {
+  "state": "Zamfara",
+  "city": "Talata Mafara"
+ },
+ "Bayelsa Medical University": {
+  "state": "Bayelsa",
+  "city": "Yenagoa"
+ },
+ "University of Agriculture and Environmental Sciences Umuagwo, Imo State": {
+  "state": "Imo",
+  "city": "Umuagwo"
+ },
+ "Confluence University of Science and Technology Osara, Kogi": {
+  "state": "Kogi",
+  "city": "Osara"
+ },
+ "Bamidele Olumilua University of Science and Technology Ikere, Ekiti State": {
+  "state": "Ekiti",
+  "city": "Ikere-Ekiti"
+ },
+ "University of Delta, Agbor": {
+  "state": "Delta",
+  "city": "Agbor"
+ },
+ "Delta University of Science and Technology, Ozoro": {
+  "state": "Delta",
+  "city": "Ozoro"
+ },
+ "Dennis Osadebe University, Asaba": {
+  "state": "Delta",
+  "city": "Asaba"
+ },
+ "Lagos State University of Education, Ijanikin": {
+  "state": "Lagos",
+  "city": "Ijanikin"
+ },
+ "Lagos State University of Science and Technology Ikorodu": {
+  "state": "Lagos",
+  "city": "Ikorodu"
+ },
+ "Shehu Shagari University of Education, Sokoto": {
+  "state": "Sokoto",
+  "city": "Sokoto"
+ },
+ "State University of Medical and Applied Sciences, Igbo-Eno, Enugu": {
+  "state": "Enugu",
+  "city": "Igbo-Eno"
+ },
+ "University of Ilesa, Osun State": {
+  "state": "Osun",
+  "city": "Ilesa"
+ },
+ "Emanuel Alayande University of Education Oyo": {
+  "state": "Oyo",
+  "city": "Oyo"
+ },
+ "Kogi State University, Kabba": {
+  "state": "Kogi",
+  "city": "Kabba"
+ },
+ "AbdulKadir Kure University, Minna Niger State": {
+  "state": "Niger",
+  "city": "Minna"
+ },
+ "Kwara State University of Education, Ilorin, Kwara State": {
+  "state": "Kwara",
+  "city": "Ilorin"
+ },
+ "Abdulsalam Abubakar University of Agriculture and Climate Action, Mokwa, Niger State": {
+  "state": "Niger",
+  "city": "Mokwa"
+ },
+ "Ebonyi State University of ICT, Science and Technology, Oferekpe, Ebonyi State": {
+  "state": "Ebonyi",
+  "city": "Oferekpe"
+ },
+ "Cross River University of Education and Entrepeneurship, Akampa, Cross River State": {
+  "state": "Cross River",
+  "city": "Akamkpa"
+ },
+ "Benue State University of Agriculture Science and Technology, Ihugh.": {
+  "state": "Benue",
+  "city": "Ihugh"
+ },
+ "University of Aeronautics and Aerospace Engineering Ezza, Ebonyi State": {
+  "state": "Ebonyi",
+  "city": "Ezza"
+ },
+ "University of Innovation, Science and Technology, Omuma, Imo State": {
+  "state": "Imo",
+  "city": "Omuma"
+ },
+ "Taraba State University of Tropical Agriculture, Science, Technology and Climate Action, Gembu": {
+  "state": "Taraba",
+  "city": "Gembu"
+ },
+ "Jigawa State University of Medical and Allied Health Sciences, Majia": {
+  "state": "Jigawa",
+  "city": "Majia"
+ },
+ "Babcock University,Ilishan-Remo": {
+  "state": "Ogun",
+  "city": "Ilishan-Remo"
+ },
+ "Igbinedion University Okada": {
+  "state": "Edo",
+  "city": "Okada"
+ },
+ "Madonna University, Okija": {
+  "state": "Anambra",
+  "city": "Okija"
+ },
+ "Bowen University, Iwo": {
+  "state": "Osun",
+  "city": "Iwo"
+ },
+ "Benson Idahosa University, Benin City": {
+  "state": "Edo",
+  "city": "Benin City"
+ },
+ "Covenant University Ota": {
+  "state": "Ogun",
+  "city": "Ota"
+ },
+ "Pan-Atlantic University, Lagos": {
+  "state": "Lagos",
+  "city": "Lagos"
+ },
+ "American University of Nigeria, Yola": {
+  "state": "Adamawa",
+  "city": "Yola"
+ },
+ "Ajayi Crowther University, Ibadan": {
+  "state": "Oyo",
+  "city": "Oyo"
+ },
+ "Al-Hikmah University, Ilorin": {
+  "state": "Kwara",
+  "city": "Ilorin"
+ },
+ "Al-Qalam University, Katsina": {
+  "state": "Katsina",
+  "city": "Katsina"
+ },
+ "Bells University of Technology, Otta": {
+  "state": "Ogun",
+  "city": "Ota"
+ },
+ "Bingham University, New Karu": {
+  "state": "Nasarawa",
+  "city": "Karu"
+ },
+ "Caritas University, Enugu": {
+  "state": "Enugu",
+  "city": "Enugu"
+ },
+ "Crawford University Igbesa": {
+  "state": "Ogun",
+  "city": "Igbesa"
+ },
+ "Crescent University": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Kwararafa University, Wukari": {
+  "state": "Taraba",
+  "city": "Wukari"
+ },
+ "Lead City University, Ibadan": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Novena University, Ogume": {
+  "state": "Delta",
+  "city": "Ogume"
+ },
+ "Redeemer's University, Ede": {
+  "state": "Osun",
+  "city": "Ede"
+ },
+ "Renaissance University, Enugu": {
+  "state": "Enugu",
+  "city": "Enugu"
+ },
+ "University of Mkar, Mkar": {
+  "state": "Benue",
+  "city": "Mkar"
+ },
+ "Joseph Ayo Babalola University, Ikeji-Arakeji": {
+  "state": "Osun",
+  "city": "Ikeji-Arakeji"
+ },
+ "Achievers University, Owo": {
+  "state": "Ondo",
+  "city": "Owo"
+ },
+ "Caleb University, Lagos": {
+  "state": "Lagos",
+  "city": "Imota"
+ },
+ "Fountain University, Oshogbo": {
+  "state": "Osun",
+  "city": "Osogbo"
+ },
+ "African University of Science and Technology, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Obong University, Obong Ntak": {
+  "state": "Akwa Ibom",
+  "city": "Obong Ntak"
+ },
+ "Salem University, Lokoja": {
+  "state": "Kogi",
+  "city": "Lokoja"
+ },
+ "Tansian University, Umunya": {
+  "state": "Anambra",
+  "city": "Umunya"
+ },
+ "Veritas University, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Wesley University Ondo": {
+  "state": "Ondo",
+  "city": "Ondo"
+ },
+ "Western Delta University, Oghara Delta State": {
+  "state": "Delta",
+  "city": "Oghara"
+ },
+ "Afe Babalola University, Ado-Ekiti - Ekiti State": {
+  "state": "Ekiti",
+  "city": "Ado-Ekiti"
+ },
+ "Godfrey Okoye University, Ugwuomu-Nike - Enugu State": {
+  "state": "Enugu",
+  "city": "Enugu"
+ },
+ "Nile University of Nigeria, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Oduduwa University, Ipetumodu - Osun State": {
+  "state": "Osun",
+  "city": "Ipetumodu"
+ },
+ "Paul University, Awka - Anambra State": {
+  "state": "Anambra",
+  "city": "Awka"
+ },
+ "Rhema University, Obeama-Asa - Rivers State": {
+  "state": "Rivers",
+  "city": "Obeama-Asa"
+ },
+ "Wellspring University, Evbuobanosa - Edo State": {
+  "state": "Edo",
+  "city": "Benin City"
+ },
+ "Adeleke University, Ede": {
+  "state": "Osun",
+  "city": "Ede"
+ },
+ "Baze University": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Landmark University, Omu-Aran.": {
+  "state": "Kwara",
+  "city": "Omu-Aran"
+ },
+ "Glorious Vision University, Ogwa, Edo State.": {
+  "state": "Edo",
+  "city": "Ogwa"
+ },
+ "Elizade University, Ilara-Mokin": {
+  "state": "Ondo",
+  "city": "Ilara-Mokin"
+ },
+ "Evangel University, Akaeze": {
+  "state": "Ebonyi",
+  "city": "Akaeze"
+ },
+ "Gregory University, Uturu": {
+  "state": "Abia",
+  "city": "Uturu"
+ },
+ "Mcpherson University, Seriki Sotayo, Ajebo": {
+  "state": "Ogun",
+  "city": "Ajebo"
+ },
+ "Southwestern University, Oku Owa": {
+  "state": "Ogun",
+  "city": "Okun-Owa"
+ },
+ "Augustine University": {
+  "state": "Lagos",
+  "city": "Ilara-Epe"
+ },
+ "Chrisland University": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Edwin Clark University, Kaigbodo": {
+  "state": "Delta",
+  "city": "Kiagbodo"
+ },
+ "Hallmark University, Ijebi Itele, Ogun": {
+  "state": "Ogun",
+  "city": "Ijebu-Itele"
+ },
+ "Hezekiah University, Umudi": {
+  "state": "Imo",
+  "city": "Umudi"
+ },
+ "Kings University, Ode Omu": {
+  "state": "Osun",
+  "city": "Ode-Omu"
+ },
+ "Micheal & Cecilia Ibru University": {
+  "state": "Delta",
+  "city": "Agbarha-Otor"
+ },
+ "Mountain Top University": {
+  "state": "Ogun",
+  "city": "Ibafo"
+ },
+ "Ritman University, Ikot Ekpene, Akwa Ibom": {
+  "state": "Akwa Ibom",
+  "city": "Ikot Ekpene"
+ },
+ "Summit University, Offa": {
+  "state": "Kwara",
+  "city": "Offa"
+ },
+ "Christopher University Mowe": {
+  "state": "Ogun",
+  "city": "Mowe"
+ },
+ "Kola Daisi University Ibadan, Oyo State": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Anchor University Ayobo Lagos State": {
+  "state": "Lagos",
+  "city": "Ayobo"
+ },
+ "Dominican University Ibadan Oyo State": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Legacy University, Okija Anambra State": {
+  "state": "Anambra",
+  "city": "Okija"
+ },
+ "Arthur Javis University Akpoyubo Cross river State": {
+  "state": "Cross River",
+  "city": "Akpabuyo"
+ },
+ "Ojaja University Eiyenkorin, Kwara State": {
+  "state": "Kwara",
+  "city": "Eiyenkorin"
+ },
+ "Coal City University Enugu State": {
+  "state": "Enugu",
+  "city": "Enugu"
+ },
+ "Clifford University Owerrinta Abia State": {
+  "state": "Abia",
+  "city": "Owerrinta"
+ },
+ "Spiritan University, Nneochi Abia State": {
+  "state": "Abia",
+  "city": "Nneochi"
+ },
+ "Precious Cornerstone University, Oyo": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "PAMO University of Medical Sciences, Portharcourt": {
+  "state": "Rivers",
+  "city": "Port Harcourt"
+ },
+ "Atiba University Oyo": {
+  "state": "Oyo",
+  "city": "Oyo"
+ },
+ "Eko University of Medical and Health Sciences Ijanikin, Lagos": {
+  "state": "Lagos",
+  "city": "Ijanikin"
+ },
+ "Skyline University, Kano": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Greenfield University, Kaduna": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Dominion University Ibadan, Oyo State": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Trinity University Ogun State": {
+  "state": "Ogun",
+  "city": null
+ },
+ "Westland University Iwo, Osun State": {
+  "state": "Osun",
+  "city": "Iwo"
+ },
+ "Topfaith University, Mkpatak, Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Mkpatak"
+ },
+ "Thomas Adewumi University, Oko-Irese, Kwara State": {
+  "state": "Kwara",
+  "city": "Oko-Irese"
+ },
+ "Maranatha University, Lagos": {
+  "state": "Lagos",
+  "city": "Lagos"
+ },
+ "Ave Maria University, Piyanko, Nasarawa State": {
+  "state": "Nasarawa",
+  "city": "Piyanko"
+ },
+ "Al-Istiqama University, Sumaila, Kano State": {
+  "state": "Kano",
+  "city": "Sumaila"
+ },
+ "Mudiame University, Irrua, Edo State": {
+  "state": "Edo",
+  "city": "Irrua"
+ },
+ "Havilla University, Nde-Ikom, Cross River State": {
+  "state": "Cross River",
+  "city": "Ikom"
+ },
+ "Claretian University of Nigeria, Nekede, Imo State": {
+  "state": "Imo",
+  "city": "Nekede"
+ },
+ "Karl-Kumm University, Vom, Plateau State": {
+  "state": "Plateau",
+  "city": "Vom"
+ },
+ "James Hope University, Lagos, Lagos State": {
+  "state": "Lagos",
+  "city": "Lagos"
+ },
+ "Maryam Abacha American University of Nigeria, Kano State": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Capital City University, Kano State": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Ahman Pategi University, Kwara State": {
+  "state": "Kwara",
+  "city": "Patigi"
+ },
+ "University of Offa, Kwara State": {
+  "state": "Kwara",
+  "city": "Offa"
+ },
+ "Mewar International University, Masaka, Nasarawa State": {
+  "state": "Nasarawa",
+  "city": "Masaka"
+ },
+ "Edusoko University, Bida, Niger State": {
+  "state": "Niger",
+  "city": "Bida"
+ },
+ "Philomath University, Kuje, Abuja": {
+  "state": "FCT",
+  "city": "Kuje"
+ },
+ "Anan University, Kwall, Plateau State": {
+  "state": "Plateau",
+  "city": "Kwall"
+ },
+ "North Eastern University, Gombe": {
+  "state": "Gombe",
+  "city": "Gombe"
+ },
+ "Al-Ansar University, Maiduguri, Borno": {
+  "state": "Borno",
+  "city": "Maiduguri"
+ },
+ "Margaret Lawrence University, Umunede, Delta State": {
+  "state": "Delta",
+  "city": "Umunede"
+ },
+ "Khalifa Isiyaku Rabiu University, Kano": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Sports University, Idumuje, Ugboko, Delta State": {
+  "state": "Delta",
+  "city": "Idumuje-Ugboko"
+ },
+ "Baba Ahmed University, Kano State": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Saisa University of Medical Sciences and Technology, Sokoto State": {
+  "state": "Sokoto",
+  "city": null
+ },
+ "Nigerian British University, Asa, Abia State": {
+  "state": "Abia",
+  "city": "Asa"
+ },
+ "Peter University, Achina-Onneh Anambra State": {
+  "state": "Anambra",
+  "city": "Achina"
+ },
+ "Newgate University, MInna, Niger State.": {
+  "state": "Niger",
+  "city": "Minna"
+ },
+ "European University of Nigeria, Duboyi, FCT": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "NorthWest University Sokoto State": {
+  "state": "Sokoto",
+  "city": null
+ },
+ "Rayhaan University, Kebbi": {
+  "state": "Kebbi",
+  "city": "Birnin Kebbi"
+ },
+ "Muhammad Kamalud University Kwara": {
+  "state": "Kwara",
+  "city": "Ilorin"
+ },
+ "Sam Maris University, Ondo": {
+  "state": "Ondo",
+  "city": null
+ },
+ "Aletheia University, Ago-Iwoye Ogun State": {
+  "state": "Ogun",
+  "city": "Ago-Iwoye"
+ },
+ "Lux Mundi University Umuahia, Abia State": {
+  "state": "Abia",
+  "city": "Umuahia"
+ },
+ "Maduka University, Ekwegbe, Enugu State": {
+  "state": "Enugu",
+  "city": "Ekwegbe"
+ },
+ "PeaceLand University, Enugu State": {
+  "state": "Enugu",
+  "city": null
+ },
+ "Amadeus University, Amizi, Abia State": {
+  "state": "Abia",
+  "city": "Amizi"
+ },
+ "Vision University, Ikogbo, Ogun State": {
+  "state": "Ogun",
+  "city": "Ikogbo"
+ },
+ "Azman University, Kano State": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Huda University, Gusau, Zamafara State": {
+  "state": "Zamfara",
+  "city": "Gusau"
+ },
+ "Franco British International University, Kaduna State": {
+  "state": "Kaduna",
+  "city": null
+ },
+ "Canadian University of Nigeria, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Gerar University of Medical Science Imope Ijebu, Ogun State.": {
+  "state": "Ogun",
+  "city": "Imope-Ijebu"
+ },
+ "British Canadian University, Obufu Cross River State": {
+  "state": "Cross River",
+  "city": "Obufu"
+ },
+ "Hensard University, Toru-Orua, Sagbama, Bayelsa State": {
+  "state": "Bayelsa",
+  "city": "Toru-Orua"
+ },
+ "Phoenix University, Agwada, Nasarawa State": {
+  "state": "Nasarawa",
+  "city": "Agwada"
+ },
+ "Wigwe University, Isiokpo Rivers State": {
+  "state": "Rivers",
+  "city": "Isiokpo"
+ },
+ "Hillside University of Science and Technology, Okemisi, Ekiti State": {
+  "state": "Ekiti",
+  "city": "Okemesi"
+ },
+ "University on the Niger, Umunya, Anambra state": {
+  "state": "Anambra",
+  "city": "Umunya"
+ },
+ "Elrazi Medical University Yargaya University, Kano State": {
+  "state": "Kano",
+  "city": null
+ },
+ "Venite University, Iloro-Ekiti, Ekiti State": {
+  "state": "Ekiti",
+  "city": "Iloro-Ekiti"
+ },
+ "Shanahan University Onitsha, Anambra State": {
+  "state": "Anambra",
+  "city": "Onitsha"
+ },
+ "Mercy Medical University, Iwo, Ogun State": {
+  "state": "Osun",
+  "city": "Iwo"
+ },
+ "Cosmopolitan University Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Miva Open University, Abuja FCT": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Iconic Open University, Sokoto State.": {
+  "state": "Sokoto",
+  "city": null
+ },
+ "West Midlands Open University, Ibadan, Oyo State": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Al-Muhibbah Open University, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "El-Amin University, Minna, Niger State": {
+  "state": "Niger",
+  "city": "Minna"
+ },
+ "College of Petroleum and Energy Studies, Kaduna State": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Jewel University, Gombe state": {
+  "state": "Gombe",
+  "city": "Gombe"
+ },
+ "Prime University, Kuje, FCT Abuja": {
+  "state": "FCT",
+  "city": "Kuje"
+ },
+ "Nigerian University of Technology and Management, Apapa, Lagos State": {
+  "state": "Lagos",
+  "city": "Lagos"
+ },
+ "Al-Bayan University, Ankpa, Kogi State": {
+  "state": "Kogi",
+  "city": "Ankpa"
+ },
+ "Lighthouse University, Evbobanosa, Edo State": {
+  "state": "Edo",
+  "city": "Evbobanosa"
+ },
+ "African University of Economics, FCT, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "New City University, Ayetoro, Ogun State": {
+  "state": "Ogun",
+  "city": "Ayetoro"
+ },
+ "University of Fortune, Igbotako, Ondo State": {
+  "state": "Ondo",
+  "city": "Igbotako"
+ },
+ "Eranova University, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Minaret University, Ikirun, Osun State": {
+  "state": "Osun",
+  "city": "Ikirun"
+ },
+ "Abdulrasaq Abubakar Toyin University, Oke-Ogba, Ganmo, Ilorin, Kwara State": {
+  "state": "Kwara",
+  "city": "Ganmo"
+ },
+ "Southern Atlantic University, Uyo, Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Uyo"
+ },
+ "Lens University, Ilemona, Kwara State": {
+  "state": "Kwara",
+  "city": "Ilemona"
+ },
+ "Monarch University, Iyesi-Ota, Ogun State": {
+  "state": "Ogun",
+  "city": "Iyesi-Ota"
+ },
+ "Tonie Iredia University of Communication, Benin City, Edo State": {
+  "state": "Edo",
+  "city": "Benin City"
+ },
+ "Isaac Balami University of Aeronautics and Management, Lagos State": {
+  "state": "Lagos",
+  "city": null
+ },
+ "Kevin Eze University, Mgbowo, Enugu State": {
+  "state": "Enugu",
+  "city": "Mgbowo"
+ },
+ "Tazkiyah University, Kaduna, Kaduna State": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Leadership University, Abuja, FCT": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Jimoh Babalola University, Ilorin, Kwara State": {
+  "state": "Kwara",
+  "city": "Ilorin"
+ },
+ "Bridget University Mbaise, Okirika-Nweke, Imo State": {
+  "state": "Imo",
+  "city": "Okirika-Nweke"
+ },
+ "Greenland University, Jalingo, Taraba State": {
+  "state": "Taraba",
+  "city": "Jalingo"
+ },
+ "JEFAP University, Suleja, Niger State": {
+  "state": "Niger",
+  "city": "Suleja"
+ },
+ "Azione Verde University, Amaigbo, Imo State": {
+  "state": "Imo",
+  "city": "Amaigbo"
+ },
+ "Unique Open University, Ojo, Lagos State": {
+  "state": "Lagos",
+  "city": "Ojo"
+ },
+ "American Open University, Abeokuta, Ogun State": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Millenium Crest University, Ikare Akoko, Ondo State": {
+  "state": "Ondo",
+  "city": "Ikare Akoko"
+ },
+ "Abdulfattah Durojaiye University, Abeokuta Ogun State": {
+  "state": "Ogun",
+  "city": "Abeokuta"
+ },
+ "Euston University, Abakaliki, Ebonyi State": {
+  "state": "Ebonyi",
+  "city": "Abakaliki"
+ },
+ "Adeche Momoh University, Igarra, Edo State": {
+  "state": "Edo",
+  "city": "Igarra"
+ },
+ "Sani Bello University, Kontagora Niger State": {
+  "state": "Niger",
+  "city": "Kontagora"
+ },
+ "Godday Erewa University, Sapele, Delta State": {
+  "state": "Delta",
+  "city": "Sapele"
+ },
+ "Owolabi University, Oke Ila Orangun": {
+  "state": "Osun",
+  "city": "Oke Ila Orangun"
+ },
+ "Regnum Medical University, Anthony, Lagos State": {
+  "state": "Lagos",
+  "city": "Anthony"
+ },
+ "City University Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Transatlantic University of Medicine and Health Sciences, Umuchukwu, Anambra State": {
+  "state": "Anambra",
+  "city": "Umuchukwu"
+ },
+ "Maria Assumpta University Owerri, Imo State": {
+  "state": "Imo",
+  "city": "Owerri"
+ },
+ "High Flyers University, Ikere-Ekiti, Ekiti State": {
+  "state": "Ekiti",
+  "city": "Ikere-Ekiti"
+ },
+ "Ummah University of Nigeria, Abuja": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Pearl University, Calabar, Cross river": {
+  "state": "Cross River",
+  "city": "Calabar"
+ },
+ "Omega University Kaduna": {
+  "state": "Kaduna",
+  "city": "Kaduna"
+ },
+ "Crestfield University, Erin-Osun, Osun State": {
+  "state": "Osun",
+  "city": "Erin-Osun"
+ },
+ "Godswill Akpabio University, Uyo, Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Uyo"
+ },
+ "Heerey University, Aba, Abia State": {
+  "state": "Abia",
+  "city": "Aba"
+ },
+ "Mu\u2019azu University, Minna, Niger State": {
+  "state": "Niger",
+  "city": "Minna"
+ },
+ "Alolade Oyinlola University, Okuku, Osun State": {
+  "state": "Osun",
+  "city": "Okuku"
+ },
+ "Emmanuel Ekot University, Eket, Akwa Ibom State": {
+  "state": "Akwa Ibom",
+  "city": "Eket"
+ },
+ "Nancy Ann Spring University, Makurdi, Benue State": {
+  "state": "Benue",
+  "city": "Makurdi"
+ },
+ "Ekiti-North University, Ire-Ekiti, Ekiti State": {
+  "state": "Ekiti",
+  "city": "Ire-Ekiti"
+ },
+ "The Rock University, Awo-Omamma, Oru East, Imo State": {
+  "state": "Imo",
+  "city": "Awo-Omamma"
+ },
+ "Okunland University, Isanlu, Kogi State": {
+  "state": "Kogi",
+  "city": "Isanlu"
+ },
+ "American Imperial University of Nigeria, Wasimi, Oyo State": {
+  "state": "Oyo",
+  "city": "Wasimi"
+ },
+ "David Maduemezia University, Asaba, Delta State": {
+  "state": "Delta",
+  "city": "Asaba"
+ },
+ "Fortune University, Magama Gumau, Bauchi State": {
+  "state": "Bauchi",
+  "city": "Magama Gumau"
+ },
+ "Legend Metropolitan University, Abuja, FCT": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Dolphin Maria University, Bauchi, Bauchi State": {
+  "state": "Bauchi",
+  "city": "Bauchi"
+ },
+ "Agga University, Yola, Adamawa State": {
+  "state": "Adamawa",
+  "city": "Yola"
+ },
+ "Aminu Dabo University of Health Sciences, Kano, Kano State": {
+  "state": "Kano",
+  "city": "Kano"
+ },
+ "Adorable University of Nigeria, Abuja, FCT": {
+  "state": "FCT",
+  "city": "Abuja"
+ },
+ "Stella Maris University, Umuechem, Rivers State": {
+  "state": "Rivers",
+  "city": "Umuechem"
+ },
+ "Canaanland University, Ezinihitte - Mbaise, Imo State": {
+  "state": "Imo",
+  "city": "Ezinihitte-Mbaise"
+ },
+ "Oyo Empire University, Kishi, Oyo State": {
+  "state": "Oyo",
+  "city": "Kishi"
+ },
+ "Obokun University, Ilase-Ijesa, Osun State": {
+  "state": "Osun",
+  "city": "Ilase-Ijesa"
+ },
+ "ACE Open University, Ibadan, Oyo State": {
+  "state": "Oyo",
+  "city": "Ibadan"
+ },
+ "Adin Open University, Ubulu-Unor, Delta State": {
+  "state": "Delta",
+  "city": "Ubulu-Unor"
+ },
+ "Bloomwoods Open University, Ibeju-Lekki, Lagos State": {
+  "state": "Lagos",
+  "city": "Ibeju-Lekki"
+ },
+ "Frontier Open University, Ilorin, Kwara State": {
+  "state": "Kwara",
+  "city": "Ilorin"
+ },
+ "SKAUP Open University, Abuja, FCT": {
+  "state": "FCT",
+  "city": "Abuja"
+ }
+}

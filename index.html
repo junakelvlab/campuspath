@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>CampusPath — Your Future. Your Course. Your Path.</title>
+    <meta name="description" content="CampusPath helps Nigerian students choose a course and university, check admission requirements against official sources, and prepare for university life." />
+    <meta name="theme-color" content="#06110D" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/brand/app-icon-32.png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/brand/app-icon-180.png" />
+    <meta property="og:title" content="CampusPath" />
+    <meta property="og:description" content="Your Future. Your Course. Your Path." />
+    <meta property="og:image" content="/brand/app-icon-512.png" />
+    <script>
+      // CampusPath Control (/control) is a separately built, privately maintained bundle.
+      // Access is never granted by this route: every Control action is authorised server-side by Supabase role checks.
+      if (/^\/control(\/|$)/.test(location.pathname)) {
+        window.__cp_control = 1;
+        var v = "__CONTROL_VERSION__";
+        var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/control/app.css?v=" + v; document.head.appendChild(l);
+        var s = document.createElement("script"); s.type = "module"; s.src = "/control/app.js?v=" + v; document.head.appendChild(s);
+        document.title = "CampusPath Control";
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>CampusPath needs JavaScript enabled.</noscript>
+    <script type="module" src="/src/client/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+# CampusPath Control (admin console) is maintained privately and never pushed to the public repository.
+control/
+website.json
